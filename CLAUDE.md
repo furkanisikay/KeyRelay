@@ -1,5 +1,8 @@
 # KeyRelay — guide for AI-assisted development
 
+Depo türü: herkese açık
+Takip sayfası: kuruluşun proje listesinde (Softivation/furkan-dusunce, PROJELER.md)
+
 KeyRelay forwards a physical keyboard (and the extra mouse buttons) from an Android tablet to a Windows PC so that
 Alt+Tab, Win, Ctrl+Alt+Del and the lock-screen PIN work while the PC is remote-controlled from the tablet. Read
 [README.md](README.md) for the user view and [docs/protocol.md](docs/protocol.md) for the wire format before changing
