@@ -23,7 +23,7 @@ the shared vectors agree, and an older peer behaves sensibly.
 4. **Check the limits the transport already has.** Frames are at most 512 bytes and share one TLS socket with key
    traffic; anything bulky (files, large clipboard data) needs its own channel so keys are never delayed behind it.
 5. **Agent pipe and control pipe are protocols too.** Service↔agent frames (`AgentLink`) and tray↔service control
-   commands (`ControlMessages`) follow the same rules; state-changing control commands must keep the active-session
+   commands (`ControlMessages.cs`) follow the same rules; state-changing control commands must keep the active-session
    check.
 6. **Verify:** `cd windows; dotnet test KeyRelay.slnx` and `.\android\gradlew.bat -p android test`. If behaviour on a
    device changes, follow the `device-testing` skill.
